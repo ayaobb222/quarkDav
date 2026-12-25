@@ -15,8 +15,8 @@ compatibility_date = "2026-10-08"
 
 [[kv_namespaces]]
 binding = "MYDAV_KV"
-id = "REPLACE_WITH_YOUR_KV_ID"
-preview_id = "REPLACE_WITH_YOUR_KV_ID"
+id = "aa551e06fc1541eba4b2a94a225177c6"
+preview_id = "aa551e06fc1541eba4b2a94a225177c6"
 
 [vars]
 # 302 to the Quark CDN. "proxy" would stream every byte through the edge and
